@@ -19,6 +19,8 @@ ClipTrim requires `ffmpeg` and `ffprobe` as Tauri Sidecars.
    - `ffmpeg-x86_64-pc-windows-msvc.exe`
    - `ffprobe-x86_64-pc-windows-msvc.exe`
 
+The copies committed in `src-tauri/bin/` are a GPLv3 build of FFmpeg. Its license, version and source are in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+
 ### Running Locally
 To verify the sidecar integration in dev mode:
 ```bash
